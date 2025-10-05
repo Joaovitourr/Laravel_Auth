@@ -21,7 +21,15 @@ Services e Injeção de Dependência
 Blade Templates
 Controle de rotas e Fallback
 
+1. Clone o repositório:
+
+```bash
+git clone https://github.com/Joaovitourr/Laravel_Auth.git
+cd Laravel_Auth
+
 /// EN 
+
+
 
 
 💻 Authentication and Post Management System built with Laravel
@@ -45,4 +53,10 @@ Services & Dependency Injection
 Blade Templates
 Route Control & Fallback Handling
 
-📦 Source code available on GitHub for study and demonstration.
+
+
+1. Clone:
+
+```bash
+git clone https://github.com/Joaovitourr/Laravel_Auth.git
+cd Laravel_Auth
